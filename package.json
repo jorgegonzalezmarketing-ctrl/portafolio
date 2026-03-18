@@ -1,0 +1,11 @@
+{
+    "name": "reels-portfolio",
+    "version": "1.0.0",
+    "description": "Una web estética del 2026 para mostrar videos verticales.",
+    "scripts": {
+        "start": "servor ."
+    },
+    "dependencies": {
+        "servor": "^4.0.2"
+    }
+}

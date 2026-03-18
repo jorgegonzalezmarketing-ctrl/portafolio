@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J. Creator | Cinematic Portfolio</title>
+    <!-- Google Fonts: Inter para UI limpia, Playfair Display para toques cinematográficos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos (Lucide Icons) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    
+    <!-- Navbar Minimalista -->
+    <nav class="navbar">
+        <div class="logo">J<span>.CREATOR</span></div>
+        <a href="#contacto" class="btn-primary">Hablemos de tu proyecto</a>
+    </nav>
+
+    <!-- Super Premium Hero Section -->
+    <header class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-content">
+            <h1 class="glitch-text" data-text="Visuales que impactan.">Visuales que impactan.</h1>
+            <p>Especialista en contenido vertical (Reels & TikToks) de alto rendimiento y estética cinematográfica. Hago que tu marca sea imposible de ignorar.</p>
+        </div>
+    </header>
+
+    <!-- Portfolio Web 2026 Layout (Masonry-like) -->
+    <main class="portfolio-section" id="portfolio">
+        <div class="section-header">
+            <h2>Featured Work.</h2>
+            <div class="filter-pills">
+                <button class="active">Todos</button>
+                <button>Reels</button>
+                <button>Comerciales</button>
+            </div>
+        </div>
+
+        <div class="video-grid" id="videoGrid">
+            <!-- Los videos se inyectarán aquí vía app.js -->
+        </div>
+    </main>
+
+    <!-- Call to action premium -->
+    <section class="cta-section" id="contacto">
+        <div class="glass-card">
+            <h2>¿Listo para llevar tu contenido al siguiente nivel?</h2>
+            <p>Trabajemos juntos para crear visuales que retengan la atención de tu audiencia desde el primer segundo.</p>
+            <a href="mailto:tu-correo@email.com" class="btn-primary large">Empezar Proyecto <i data-lucide="arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 J.Creator. Diseñado para impactar.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="datos.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // Inicializar iconos
+        lucide.createIcons();
+    </script>
+</body>
+</html>
